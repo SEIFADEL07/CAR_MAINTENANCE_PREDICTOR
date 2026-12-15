@@ -1,0 +1,38 @@
+CAR HEALTH PREDICTOR
+Semester 1 - Backend Setup
+
+Requirements:
+Python 3.12
+Git
+
+1. Create a virtual environment:
+python -m venv .venv
+
+2. Activate the environment (Windows):
+.venv\Scripts\activate
+
+3. Install dependencies:
+python -m pip install -r requirements.txt
+
+4. Initialize the database:
+python -c "import sys; sys.path.insert(0, 'backend'); from database import create_tables; create_tables()"
+
+5. Start the backend:
+python -m uvicorn api:app --app-dir backend --reload
+
+6. Open the API documentation:
+http://127.0.0.1:8000/docs
+
+Database:
+SQLite
+
+Backend:
+Python + FastAPI
+
+Note:
+The database starts empty.
+Verified maintenance rules and sample records
+will be imported separately.
+
+Independent testing and QA:
+Abdelhady
